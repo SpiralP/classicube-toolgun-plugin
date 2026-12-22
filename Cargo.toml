@@ -16,8 +16,8 @@ classicube-sys = "=5.0.0"
 nalgebra = "=0.35.0"
 nalgebra-glm = "=0.21.0"
 rodio = { version = "=0.22.2", default-features = false, features = ["playback", "wav"] }
-tracing = "=0.1.44"
-tracing-subscriber = { version = "=0.3.23", features = ["env-filter"] }
+tracing = "=0.1.45"
+tracing-subscriber = { version = "=0.3.24", features = ["env-filter"] }
 
 [build-dependencies]
 classicube-sys = "=5.0.0"
