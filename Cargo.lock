@@ -90,8 +90,27 @@ dependencies = [
  "quote",
  "regex",
  "rustc-hash",
- "shlex",
+ "shlex 1.3.0",
  "syn 2.0.117",
+]
+
+[[package]]
+name = "bindgen"
+version = "0.73.2"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "787ef8ef523575546b106a58213d6e6b06198a05c2f757258c68a74273670cfa"
+dependencies = [
+ "bitflags 2.11.1",
+ "cexpr",
+ "clang-sys",
+ "log",
+ "prettyplease",
+ "proc-macro2",
+ "quote",
+ "regex",
+ "rustc-hash",
+ "shlex 2.0.1",
+ "syn 3.0.10",
 ]
 
 [[package]]
@@ -146,7 +165,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "a1dce859f0832a7d088c4f1119888ab94ef4b5d6795d1ce05afb7fe159d79f98"
 dependencies = [
  "find-msvc-tools",
- "shlex",
+ "shlex 1.3.0",
 ]
 
 [[package]]
@@ -187,7 +206,7 @@ version = "4.0.0+ClassiCube.1.3.8"
 source = "git+https://github.com/SpiralP/rust-classicube-helpers.git#74a2ae392b75bc4ce5431900cba9d86a313ea1fc"
 dependencies = [
  "async-dispatcher",
- "classicube-sys",
+ "classicube-sys 5.0.0+ClassiCube.1.3.8",
  "futures",
  "futures-timer",
  "paste",
@@ -201,7 +220,20 @@ version = "5.0.0+ClassiCube.1.3.8"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "6ff8b288cd38f7685b2de04f754bb679d212fc6b1f497100ca014cb842da050f"
 dependencies = [
- "bindgen",
+ "bindgen 0.72.1",
+ "cc",
+ "fs_extra",
+ "paste",
+ "regex",
+]
+
+[[package]]
+name = "classicube-sys"
+version = "7.0.0+ClassiCube.1.4.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "6ff7d1cdb123cbd51aaf817d8673dee613235d51790b83f6170f095bb11d5a54"
+dependencies = [
+ "bindgen 0.73.2",
  "cc",
  "fs_extra",
  "paste",
@@ -216,7 +248,7 @@ dependencies = [
  "approx",
  "byteorder",
  "classicube-helpers",
- "classicube-sys",
+ "classicube-sys 7.0.0+ClassiCube.1.4.0",
  "nalgebra",
  "nalgebra-glm",
  "png",
@@ -1160,6 +1192,12 @@ name = "shlex"
 version = "1.3.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "0fda2ff0d084019ba4d7c6f371c95d8fd75ce3524c3cb8fb653a3023f6323e64"
+
+[[package]]
+name = "shlex"
+version = "2.0.1"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "f8fadd59c855ef2080decdef8ff161eb6661b86933c9d82e5ba29dc602a55aba"
 
 [[package]]
 name = "signal-hook-registry"
